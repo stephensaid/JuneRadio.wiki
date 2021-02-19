@@ -1,7 +1,7 @@
 # JuneRadio
 
-
-_[Insert image of radio with button and knob layouts and labels]_
+![Button configuration](assets/images/Button configuration – 1.jpg)
+Button and knob layout
 
 ## Standby mode
 In StandBy mode, the radio displays the time screen with weather information. When first turned on, the radio is in StandBy mode.
