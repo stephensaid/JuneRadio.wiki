@@ -2,7 +2,7 @@
 
 > **Under Construction**
 
-![Button configuration](https://github.com/stephensaid/JuneRadio/blob/master/assets/images/Button%20configuration%20%E2%80%93%201.jpg?raw=true)
+![Button configuration](https://github.com/stephensaid/JuneRadio/blob/master/assets/screens/2x/Button%20configuration%20%E2%80%93%201%402x.jpg?raw=true)
 
 Mode | Function | RED | YELLOW | WHITE | BLUE | SELECTOR BTN | VOLUME BTN | SELECTOR KNOB | VOLUME KNOB
 -----|-----|-----|-----|-----|-----|-----|-----|-----|-----
